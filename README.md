@@ -50,7 +50,3 @@ This is a prompt-based skill, not a standalone application or trained model. Res
 ## Related project
 
 Digital Twin — a broader framework for personalized AI thought partnership and writing.
-
-## License
-
-No license has been selected yet. Public visibility alone does not grant permission to redistribute or modify this project.
